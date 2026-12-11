@@ -1,0 +1,5 @@
+Alert level,Rule,Why,Action
+Red,P(surge) ≥ 0.62,Minimises cost when a missed surge costs 2× a false alarm (costly actions),"Respond. Surge likely next week. Do everything in Yellow, plus targeted fogging around reported cases, community clean-up campaigns and alerts to clinics and hospitals to prepare for more patients."
+Yellow,0.25 ≤ P(surge) < 0.62,Minimises cost when a missed surge costs 5× a false alarm (cheap actions),"Prepare. Intensify breeding-site inspections and larviciding in areas with recent cases. Push public reminders to clean, cover and discard water containers. Check fogging stock and team rosters."
+Green,P(surge) < 0.25,Acting would cost more than it saves,Routine surveillance. Keep weekly search-and-destroy of breeding sites and community clean-ups.
+High-burden flag,"Forecast ≥ 2,170 cases",Training 75th percentile; shown alongside any level,"Keep treatment capacity and reporting staff ready, even without a surge."

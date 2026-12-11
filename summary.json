@@ -1,0 +1,21 @@
+{
+  "holdout_period": "2020-01-05 to 2022-12-25",
+  "forecast_model": "Random Forest (History + weather)",
+  "forecast_holdout_mae": 126.3,
+  "naive_holdout_mae": 134.1,
+  "interval_80_coverage": 0.89,
+  "surge_definition": "cases >= 1.2 x mean of weeks t-5..t-2",
+  "surge_model": "Random Forest (Case history)",
+  "surge_holdout_roc_auc": 0.703,
+  "cost_ratio_yellow": 5,
+  "cost_ratio_red": 2,
+  "red_threshold": 0.62,
+  "yellow_threshold": 0.25,
+  "high_burden_cases": 2169.5,
+  "holdout_confusion_any_alert": {
+    "tn": 71,
+    "fp": 65,
+    "fn": 3,
+    "tp": 16
+  }
+}
